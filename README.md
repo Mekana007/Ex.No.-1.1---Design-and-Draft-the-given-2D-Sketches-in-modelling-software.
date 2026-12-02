@@ -1,48 +1,84 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+# EX.No.1 - CREATE A 3D SOLID MODEL AND DRAFT IT
 
 ## AIM
 
-To sketch the given drawing with dimensions using fusion 360 tool.
+To create a 3D solid model of the given drawing and draft it with dimensions using Autodesk Fusion 360.
 
 ## REQUIREMENTS
 
-  1. Autodesk fusion 360
-  2. Windows 10
-  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
-  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-  
+1. Autodesk Fusion 360
+2. Windows 10
+3. 16 GB of RAM (integrated graphics with 2 GB or more recommended)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload
+
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+### Step 1:
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+Open Fusion 360, create a new design and select the front plane using the Create Sketch option.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+### Step 2:
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+Draw the outer shape and inner openings using the line, circle and arc tools according to the given dimensions.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+![Sketch tools](Screenshot%202026-12-02%20151528.png)
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+### Step 3:
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+Use the Trim and other sketch modification tools to remove unwanted portions and obtain the required shape.
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+![Modify sketch](Screenshot%202026-12-02%20151542.png)
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+### Step 4:
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+Apply suitable sketch constraints and check the dimensions of the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+![Constraints](Screenshot%202026-12-02%20151610.png)
 
+### Step 5:
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+Once the sketch is completed, click on Finish Sketch.
+
+![Finish Sketch](Screenshot%202026-12-02%20151617.png)
+
+### Step 6:
+
+Go to the Solid workspace and select the Extrude option from the Create menu.
+
+![Solid tools](Screenshot%202026-12-02%20151633.png)
+
+### Step 7:
+
+Select the required sketch profile and choose Symmetric as the direction. Set the total thickness to 40 mm using the Whole Length measurement option. Select New Body and click OK.
+
+![Extrude tool](Screenshot%202026-12-02%20151719.png)
+
+![Extrude settings](Screenshot%202026-12-02%20151731.png)
+
+### Step 8:
+
+Use the solid modification tools if any further changes are required. Check the completed model in the isometric view.
+
+![Modify solid](Screenshot%202026-12-02%20151641.png)
+
+### Step 9:
+
+Switch to Drawing mode and create a new drawing from the completed 3D model. Select ISO standard and millimetres as the unit.
+
+### Step 10:
+
+Place the front, side, top and isometric views on the drawing sheet. Add the required dimensions and fill in the title block details. Save the completed drawing.
 
 ## OUTPUT
 
+### 3D SOLID MODEL
+
+![3D Model](Screenshot%202026-12-02%20151910.png)
+
+### ENGINEERING DRAWING
+
+![Engineering Drawing](CAD%20Drawing%20with%20Updated%20Title%20Block.png)
 
 ## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+
+Thus, the given 3D solid model was successfully created and drafted with dimensions using Autodesk Fusion 360.
